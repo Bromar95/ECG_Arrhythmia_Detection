@@ -1,0 +1,7 @@
+model,stage,n_test,macro_f1,ci_low,ci_high,f1_shaoxing,f1_ningbo
+hr_rule_stageA,A,6317,0.95,0.943,0.957,0.967,0.945
+baseline_stageA_12lead,A,6317,0.971,0.966,0.977,0.978,0.969
+resnet_stageA_12lead,A,6317,0.98,0.975,0.984,0.988,0.977
+hr_rule_stageB,B,6168,0.92,0.912,0.927,0.926,0.919
+baseline_stageB_12lead,B,6168,0.973,0.969,0.978,0.963,0.977
+resnet_stageB_12lead,B,6168,0.979,0.975,0.983,0.969,0.983

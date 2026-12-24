@@ -1,0 +1,7 @@
+model,stage,n_test,macro_f1,ci_low,ci_high,f1_shaoxing,f1_ningbo,arch,leads,af_recall,af_precision
+baseline_stageB_12lead,B,6168,0.973,0.969,0.978,0.963,0.977,baseline,12lead,0.977,0.972
+baseline_stageB_leadI,B,6168,0.962,0.957,0.968,0.95,0.967,baseline,leadI,0.961,0.953
+baseline_stageB_leadII,B,6168,0.975,0.97,0.979,0.966,0.978,baseline,leadII,0.979,0.976
+resnet_stageB_12lead,B,6168,0.979,0.975,0.983,0.969,0.983,resnet,12lead,0.975,0.98
+resnet_stageB_leadI,B,6168,0.969,0.964,0.973,0.96,0.972,resnet,leadI,0.949,0.966
+resnet_stageB_leadII,B,6168,0.977,0.973,0.981,0.969,0.98,resnet,leadII,0.97,0.973

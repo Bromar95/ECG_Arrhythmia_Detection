@@ -1,0 +1,5 @@
+dataset,inference,sensitivity,specificity,PPV,F1,AUROC
+Internal test,original,0.949,0.99,0.966,0.957,0.998
+Internal test,averaged with inverted copy,0.967,0.961,0.886,0.925,0.988
+PhysioNet 2017,original,0.958,0.797,0.323,0.483,0.941
+PhysioNet 2017,averaged with inverted copy,0.983,0.656,0.225,0.366,0.966

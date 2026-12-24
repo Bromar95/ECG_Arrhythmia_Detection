@@ -1,0 +1,7 @@
+stage,comparison,f1_difference,ci_low,ci_high,ci_excludes_zero
+A,resnet_stageA_12lead  minus  baseline_stageA_12lead,0.0083,0.0037,0.0129,True
+A,resnet_stageA_12lead  minus  hr_rule_stageA,0.0294,0.0224,0.0362,True
+A,baseline_stageA_12lead  minus  hr_rule_stageA,0.021,0.0136,0.0281,True
+B,resnet_stageB_12lead  minus  baseline_stageB_12lead,0.0058,0.0023,0.0096,True
+B,resnet_stageB_12lead  minus  hr_rule_stageB,0.0586,0.0523,0.0658,True
+B,baseline_stageB_12lead  minus  hr_rule_stageB,0.0528,0.046,0.0604,True
