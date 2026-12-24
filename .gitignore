@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.ipynb.bak
+
+# Mac and VS Code
+.DS_Store
+.vscode/
+
+# Raw datasets (download from PhysioNet, see README)
+data/
+
+# Original reference code and papers
+reference/
+
+# Large derived files, rebuilt by the notebook
+output/ecg12_200hz_float16.npy
+output/cinc17_windows.npz
+output/mitdb_windows.npz
+
+# Trained model weights (the ResNet files are over GitHub's 25 MB upload limit)
+output/models/*.pt
+
+# Helper scripts
+shrink_notebooks.py
